@@ -1,0 +1,42 @@
+{
+  "generated": "2026-07-13",
+  "source_coordinate": { "lat": 45.571, "lon": -122.772, "description": "Forest Park center" },
+  "routes": [
+    {
+      "name": "Lower Macleay to Forest Park Heart (Walking)",
+      "mode": "foot",
+      "distance_meters": 6977.2,
+      "duration_seconds": 569.2,
+      "approx_distance_miles": 4.3,
+      "approx_duration_minutes": 95,
+      "key_roads": ["Northwest Saint Helens Road", "Northwest 27th Avenue", "Northwest Raleigh Street"]
+    },
+    {
+      "name": "Skyline Cycling Route",
+      "mode": "bike",
+      "distance_meters": 12200,
+      "duration_seconds": 1140,
+      "approx_distance_miles": 7.6,
+      "approx_duration_minutes": 19,
+      "key_roads": ["NW Thompson Road", "NW Skyline Blvd", "NW Germantown Road"]
+    },
+    {
+      "name": "Forest Park to Cathedral Park via St. Johns Bridge",
+      "mode": "bike",
+      "distance_meters": 3185.2,
+      "duration_seconds": 366.2,
+      "approx_distance_miles": 2.0,
+      "approx_duration_minutes": 6,
+      "key_roads": ["NW Saint Helens Road", "Saint Johns Bridge", "N Philadelphia Ave"]
+    },
+    {
+      "name": "Forest Park to PDX Strength",
+      "mode": "bike",
+      "distance_meters": 3011.6,
+      "duration_seconds": 305.9,
+      "approx_distance_miles": 1.9,
+      "approx_duration_minutes": 5,
+      "key_roads": ["NW Saint Helens Road", "N Baltimore Avenue", "N Bradford Street"]
+    }
+  ]
+}
